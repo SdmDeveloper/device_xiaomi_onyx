@@ -29,3 +29,22 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
+
+# Axion Device Configuration
+AXION_MAINTAINER := SdmDeveloper
+AXION_PROCESSOR := SM8735
+
+# Camera Info
+AXION_CAMERA_REAR_INFO := 50,8
+AXION_CAMERA_FRONT_INFO := 20
+
+# Graphics & Display
+TARGET_ENABLE_BLUR := true
+TARGET_SUPPORTED_REFRESH_RATES := 60,90,120
+HBM_SUPPORTED := true
+HBM_NODE := /data/vendor/display/hbm_mode
+
+# Features & Performance
+TARGET_INCLUDE_AXFX := true
+PERF_GOV_SUPPORTED := true
+PERF_DEFAULT_GOV := walt
