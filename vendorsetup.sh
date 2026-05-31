@@ -1,0 +1,1 @@
+git clone https://github.com/xiaomi-onyx-dev/android_device_xiaomi_onyx device/xiaomi/onyx && git clone https://github.com/xiaomi-onyx-dev/android_device_xiaomi_onyx-kernel device/xiaomi/onyx-kernel && git clone https://gitlab.com/AdarshGrewal/proprietary_vendor_xiaomi_onyx vendor/xiaomi/onyx && git clone https://github.com/LineageOS/android_hardware_xiaomi hardware/xiaomi
